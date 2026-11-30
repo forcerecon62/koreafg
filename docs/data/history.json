@@ -13000,7 +13000,7 @@
   },
   {
     "date": "2026-11-30",
-    "composite_score": 34.5,
+    "composite_score": 34.4,
     "verdict": "공포",
     "components": [
       {
@@ -13027,14 +13027,14 @@
       {
         "key": "fx_stress",
         "label": "환율 스트레스",
-        "raw": -1.41,
-        "score": 79.4,
+        "raw": -1.4,
+        "score": 79.1,
         "verdict": "극단적 탐욕"
       },
       {
         "key": "safe_haven",
         "label": "안전자산 수요",
-        "raw": -8.6,
+        "raw": -8.35,
         "score": 22.9,
         "verdict": "극단적 공포"
       }
