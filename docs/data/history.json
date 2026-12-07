@@ -13217,5 +13217,49 @@
     ],
     "kospi_close": 5518.27,
     "kosdaq_close": 756.13
+  },
+  {
+    "date": "2026-12-07",
+    "composite_score": 39.0,
+    "verdict": "공포",
+    "components": [
+      {
+        "key": "kospi_momentum",
+        "label": "KOSPI 모멘텀",
+        "raw": -10.82,
+        "score": 21.3,
+        "verdict": "극단적 공포"
+      },
+      {
+        "key": "kosdaq_momentum",
+        "label": "KOSDAQ 모멘텀",
+        "raw": -7.0,
+        "score": 30.0,
+        "verdict": "공포"
+      },
+      {
+        "key": "volatility",
+        "label": "변동성 (KOSPI)",
+        "raw": 59.08,
+        "score": 38.3,
+        "verdict": "공포"
+      },
+      {
+        "key": "fx_stress",
+        "label": "환율 스트레스",
+        "raw": -1.4,
+        "score": 78.3,
+        "verdict": "극단적 탐욕"
+      },
+      {
+        "key": "safe_haven",
+        "label": "안전자산 수요",
+        "raw": -10.66,
+        "score": 21.3,
+        "verdict": "극단적 공포"
+      }
+    ],
+    "kospi_close": 5234.83,
+    "kosdaq_close": 708.5
   }
 ]
