@@ -13884,7 +13884,7 @@
       {
         "key": "fx_stress",
         "label": "환율 스트레스",
-        "raw": -0.42,
+        "raw": -0.4,
         "score": 56.9,
         "verdict": "탐욕"
       },
