@@ -13857,7 +13857,7 @@
   },
   {
     "date": "2026-12-25",
-    "composite_score": 49.7,
+    "composite_score": 48.0,
     "verdict": "중립",
     "components": [
       {
@@ -13884,9 +13884,9 @@
       {
         "key": "fx_stress",
         "label": "환율 스트레스",
-        "raw": -0.4,
-        "score": 56.9,
-        "verdict": "탐욕"
+        "raw": 0.25,
+        "score": 39.9,
+        "verdict": "공포"
       },
       {
         "key": "safe_haven",
@@ -13905,9 +13905,9 @@
       {
         "key": "foreign_flow",
         "label": "외국인 5일 수급",
-        "raw": -24846.3,
-        "score": 71.4,
-        "verdict": "탐욕"
+        "raw": -23011.0,
+        "score": 77.1,
+        "verdict": "극단적 탐욕"
       },
       {
         "key": "price_strength",
