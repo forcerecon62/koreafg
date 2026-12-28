@@ -13922,43 +13922,43 @@
   },
   {
     "date": "2026-12-28",
-    "composite_score": 42.9,
+    "composite_score": 43.4,
     "verdict": "공포",
     "components": [
       {
         "key": "kospi_momentum",
         "label": "KOSPI 모멘텀",
-        "raw": -6.11,
-        "score": 33.6,
+        "raw": -4.64,
+        "score": 37.2,
         "verdict": "공포"
       },
       {
         "key": "kosdaq_momentum",
         "label": "KOSDAQ 모멘텀",
-        "raw": -0.27,
-        "score": 53.4,
+        "raw": -0.6,
+        "score": 51.8,
         "verdict": "중립"
       },
       {
         "key": "volatility",
         "label": "변동성 (KOSPI)",
-        "raw": 43.66,
-        "score": 66.4,
+        "raw": 45.0,
+        "score": 64.4,
         "verdict": "탐욕"
       },
       {
         "key": "fx_stress",
         "label": "환율 스트레스",
-        "raw": 0.05,
-        "score": 45.5,
+        "raw": -0.08,
+        "score": 48.2,
         "verdict": "중립"
       },
       {
         "key": "safe_haven",
         "label": "안전자산 수요",
-        "raw": -10.5,
-        "score": 24.9,
-        "verdict": "극단적 공포"
+        "raw": -9.3,
+        "score": 26.1,
+        "verdict": "공포"
       },
       {
         "key": "market_breadth",
@@ -13970,7 +13970,7 @@
       {
         "key": "foreign_flow",
         "label": "외국인 5일 수급",
-        "raw": -15652.8,
+        "raw": -9760.5,
         "score": 77.8,
         "verdict": "극단적 탐욕"
       },
@@ -13982,7 +13982,7 @@
         "verdict": "공포"
       }
     ],
-    "kospi_close": 5139.09,
-    "kosdaq_close": 737.7
+    "kospi_close": 5246.43,
+    "kosdaq_close": 737.23
   }
 ]
