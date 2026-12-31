@@ -14117,7 +14117,7 @@
   },
   {
     "date": "2026-12-31",
-    "composite_score": 66.3,
+    "composite_score": 66.6,
     "verdict": "탐욕",
     "components": [
       {
@@ -14144,15 +14144,15 @@
       {
         "key": "fx_stress",
         "label": "환율 스트레스",
-        "raw": -0.5,
-        "score": 57.3,
+        "raw": -0.51,
+        "score": 58.1,
         "verdict": "탐욕"
       },
       {
         "key": "safe_haven",
         "label": "안전자산 수요",
-        "raw": -12.38,
-        "score": 19.8,
+        "raw": -11.26,
+        "score": 22.5,
         "verdict": "극단적 공포"
       },
       {
