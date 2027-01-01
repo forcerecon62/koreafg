@@ -14179,5 +14179,70 @@
     ],
     "kospi_close": 5177.8,
     "kosdaq_close": 779.11
+  },
+  {
+    "date": "2027-01-01",
+    "composite_score": 67.4,
+    "verdict": "탐욕",
+    "components": [
+      {
+        "key": "kospi_momentum",
+        "label": "KOSPI 모멘텀",
+        "raw": -4.37,
+        "score": 38.3,
+        "verdict": "공포"
+      },
+      {
+        "key": "kosdaq_momentum",
+        "label": "KOSDAQ 모멘텀",
+        "raw": 5.92,
+        "score": 76.3,
+        "verdict": "극단적 탐욕"
+      },
+      {
+        "key": "volatility",
+        "label": "변동성 (KOSPI)",
+        "raw": 38.49,
+        "score": 76.3,
+        "verdict": "극단적 탐욕"
+      },
+      {
+        "key": "fx_stress",
+        "label": "환율 스트레스",
+        "raw": -0.71,
+        "score": 62.8,
+        "verdict": "탐욕"
+      },
+      {
+        "key": "safe_haven",
+        "label": "안전자산 수요",
+        "raw": -11.78,
+        "score": 20.6,
+        "verdict": "극단적 공포"
+      },
+      {
+        "key": "market_breadth",
+        "label": "시장 폭 (KS-KQ)",
+        "raw": 37.38,
+        "score": 85.0,
+        "verdict": "극단적 탐욕"
+      },
+      {
+        "key": "foreign_flow",
+        "label": "외국인 5일 수급",
+        "raw": 3119.6,
+        "score": 85.0,
+        "verdict": "극단적 탐욕"
+      },
+      {
+        "key": "price_strength",
+        "label": "주가 강도 (52주)",
+        "raw": 2.0,
+        "score": 77.5,
+        "verdict": "극단적 탐욕"
+      }
+    ],
+    "kospi_close": 5177.8,
+    "kosdaq_close": 779.11
   }
 ]
