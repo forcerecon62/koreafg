@@ -14182,7 +14182,7 @@
   },
   {
     "date": "2027-01-01",
-    "composite_score": 67.4,
+    "composite_score": 67.3,
     "verdict": "탐욕",
     "components": [
       {
@@ -14216,8 +14216,8 @@
       {
         "key": "safe_haven",
         "label": "안전자산 수요",
-        "raw": -11.78,
-        "score": 20.6,
+        "raw": -11.97,
+        "score": 19.8,
         "verdict": "극단적 공포"
       },
       {
